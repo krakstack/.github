@@ -1,4 +1,4 @@
-<h1><img src="krakstack-banner.png" alt="KrakStack" width="800"></h1>
+<h1><img src="krakstack-banner.png?v=30c8063" alt="KrakStack" width="800"></h1>
 
 [Website · Site web](https://krakstack.net) · [Français](#français)
 
