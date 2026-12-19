@@ -1,1 +1,1 @@
-<img src="krakstack-profile-banner.png" alt="KrakStack" width="800">
+<img src="krakstack-banner-1280x520.png" alt="KrakStack" width="800">
